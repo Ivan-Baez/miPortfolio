@@ -24,10 +24,18 @@ export default function SobreMi() {
           <h2 className="text-5xl font-bold mb-4 text-orange-400">Soy Ivan Báez</h2>
 
           <p className="text-lg leading-relaxed text-gray-300 italic">
-            "Soy Ivan Báez, Desarrollador Full Stack enfocado en arquitectura Backend y desarrollo web moderno. Actualmente construyo aplicaciones web robustas y escalables utilizando Next.js, NestJS, TypeScript y PostgreSQL.
-             Mi enfoque combina fundamentos sólidos de ingeniería de software con metodologías agénticas y herramientas de IA asistida, lo que me permite optimizar los tiempos de desarrollo manteniendo un alto estándar de calidad, 
-             seguridad y mantenibilidad en el código. Apasionado por el aprendizaje continuo y la resolución eficiente de problemas, busco aportar impacto real a través de tecnología bien diseñada."
-          </p>
+          Desarrollador Full Stack con  orientacion  backend & Cloud Practitioner enfocado
+          en arquitectura Serverless y desarrollo web moderno. Actualmente
+          construyo aplicaciones robustas e integradas en AWS (Amplify, Lambda,
+          API Gateway), Next.js, NestJS, TypeScript y PostgreSQL. Mi enfoque
+          combina fundamentos sólidos de ingeniería de software con
+          infraestructura en la nube y herramientas de IA asistida, lo que me
+          permite optimizar tiempos de desarrollo manteniendo 
+          calidad, seguridad y mantenibilidad. Apasionado por la resolución
+          eficiente de problemas, busco aportar impacto real con tecnología bien
+          diseñada.
+         </p>
+         
           <p className="text-lg leading-relaxed text-gray-400 flex items-center gap-2">
             📍 Mendoza, Argentina
           </p>
