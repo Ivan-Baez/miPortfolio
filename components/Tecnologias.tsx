@@ -10,6 +10,7 @@ const logos = [
   { src: "/icons/apigateway.png", alt: "API Gateway" },
   { src: "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/aws-dynamodb-logo.svg", alt: "DynamoDB" },
   { src: "/icons/amplify.png", alt: "AWS Amplify" },
+  { src: "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/opencode.svg" , alt:"opencode"},
   { src: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg", alt: "Terminal" },
   { src: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg", alt: "HTML" },
   { src: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg", alt: "CSS" },
@@ -101,3 +102,5 @@ export default function Tecnologias() {
     </section>
   );
 }
+
+
